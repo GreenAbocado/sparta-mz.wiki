@@ -50,8 +50,7 @@ Response
 
 # [Widgets Data] 대시보드 위젯 데이터 조회
 
-## 기본 정보
-
+기본 정보
 | 항목 | 내용 |
 |---|---|
 | Method | GET |
@@ -59,17 +58,13 @@ Response
 | 설명 | 전체 매출, 상태별 주문 수, 재고 부족 상품 수 조회 |
 | 인증 | 필요 |
 
-## Request
-
-### Header
-
+Header
 | 이름 | 값 | 필수 | 설명 |
 |---|---|---|---|
 | Cookie | `JSESSIONID=?` | O | 세션 정보 |
 
-## Response
-
-### 성공 (상태 코드: **200 OK**)
+Response
+- 성공 (상태 코드: **200 OK**)
 
 | 필드 | 타입 | 설명 |
 |---|---|---|
@@ -81,7 +76,7 @@ Response
 | lowStockProductCount | Long | 재고가 5개 이하인 상품 수 |
 | soldOutProductCount | Long | 품절 상품 수 |
 
-**성공 예시**
+성공 예시
 
 ```json
 {
