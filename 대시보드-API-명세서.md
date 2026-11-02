@@ -48,6 +48,8 @@ Response
 }
 ```
 
+---
+
 # [Widgets Data] 대시보드 위젯 데이터 조회
 
 기본 정보
@@ -89,12 +91,11 @@ Response
   "soldOutProductCount": 0
 }
 ```
-
+---
 
 # [Charts Data] 차트 데이터 조회
 
-## 기본 정보
-
+기본 정보
 | 항목 | 내용 |
 |---|---|
 | Method | GET |
@@ -102,17 +103,13 @@ Response
 | 설명 | 대시보드 차트 표시를 위한 데이터를 제공 |
 | 인증 | 필요 |
 
-## Request
-
-### Header
-
+Header
 | 이름 | 값 | 필수 | 설명 |
 |---|---|---|---|
 | Cookie | `JSESSIONID=?` | O | 세션 정보 |
 
-## Response
-
-### 성공 (상태 코드: **200 OK**)
+Response
+- 성공 (상태 코드: **200 OK**)
 
 | 필드 | 타입 | 설명 |
 |---|---|---|
@@ -120,28 +117,25 @@ Response
 | customerStatusDistribution | List<CustomerStatusCountResponse> | 고객 상태 분포 |
 | productCategoryDistribution | List<ProductCategoryCountResponse> | 상품 카테고리별 상품 수 분포 |
 
-### ProductRatingCountResponse
-
+ProductRatingCountResponse
 | 필드 | 타입 | 설명 |
 |---|---|---|
 | rating | int | 리뷰 평점 |
 | count | Long | 해당 평점의 리뷰 개수 |
 
-### CustomerStatusCountResponse
-
+CustomerStatusCountResponse
 | 필드 | 타입 | 설명 |
 |---|---|---|
 | status | CustomerStatus | 고객 상태 |
 | count | Long | 해당 상태의 고객 수 |
 
-### ProductCategoryCountResponse
-
+ProductCategoryCountResponse
 | 필드 | 타입 | 설명 |
 |---|---|---|
 | category | ProductCategory | 상품 카테고리 |
 | count | Long | 해당 카테고리의 상품 수 |
 
-**성공 예시**
+성공 예시
 
 ```json
 {
@@ -198,10 +192,11 @@ Response
 }
 ```
 
+---
+
 # [Recent Orders List] 최근 주문 목록 조회
 
-## 기본 정보
-
+기본 정보
 | 항목 | 내용 |
 |---|---|
 | Method | GET |
@@ -210,17 +205,13 @@ Response
 | 인증 | 필요 |
 | 권한 | 관리자 |
 
-## Request
-
-### Header
-
+Header
 | 이름 | 값 | 필수 | 설명 |
 |---|---|---|---|
 | Cookie | `JSESSIONID=?` | O | 세션 정보 |
 
-## Response
-
-### 성공 (상태 코드: **200 OK**)
+Response
+- 성공 (상태 코드: **200 OK**)
 
 | 필드 | 타입 | 설명 |
 |---|---|---|
@@ -230,7 +221,7 @@ Response
 | totalPrice | Long | 총 주문 금액 |
 | status | OrderStatus | 주문 상태 |
 
-**성공 예시**
+성공 예시
 
 ```json
 [
@@ -306,7 +297,7 @@ Response
   }
 ]
 ```
-
+---
 
 # 공통 에러 코드
 
@@ -318,12 +309,3 @@ Response
 | 405 | G004 | HTTP 메서드가 잘못되었습니다. | 지원하지 않는 HTTP 메서드 요청 |
 | 401 | G005 | 인증에 실패하였습니다. | 인증되지 않은 사용자 요청 |
 | 401 | G006 | 세션이 강제 만료되었습니다. 다시 로그인 해주세요. | 세션 강제 만료 |
-
-## 에러 응답 예시
-
-```json
-{
-  "code": "G003",
-  "message": "URL 경로가 잘못되었습니다.",
-  "timestamp": "2026-11-02T14:51:17.4458451"
-}
