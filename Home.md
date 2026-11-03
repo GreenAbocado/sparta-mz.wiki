@@ -15,9 +15,11 @@
 
 1. **프로젝트 소개** [Introduction](https://github.com/GreenAbocado/sparta-mz/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 
-2. **주요 기능** [Features](https://github.com/GreenAbocado/sparta-mz/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
+2. **프로젝트 구조** [Project Structure](https://github.com/GreenAbocado/sparta-mz/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 
-3. **API 명세서**
+3. **주요 기능** [Features](https://github.com/GreenAbocado/sparta-mz/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
+
+4. **API 명세서**
    - [고객 API 명세서](https://github.com/GreenAbocado/sparta-mz/wiki/%EA%B3%A0%EA%B0%9D-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [관리자 API 명세서](https://github.com/GreenAbocado/sparta-mz/wiki/%EA%B4%80%EB%A6%AC%EC%9E%90-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [대시보드 API 명세서](https://github.com/GreenAbocado/sparta-mz/wiki/%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C-API-%EB%AA%85%EC%84%B8%EC%84%9C)
