@@ -24,3 +24,20 @@
    - [리뷰 API 명세서](https://github.com/GreenAbocado/sparta-mz/wiki/%EB%A6%AC%EB%B7%B0-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [상품 API 명세서](https://github.com/GreenAbocado/sparta-mz/wiki/%EC%83%81%ED%92%88-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [주문 API 명세서](https://github.com/GreenAbocado/sparta-mz/wiki/%EC%A3%BC%EB%AC%B8-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+
+---
+
+## 기술 스택
+## 3. 기술 스택
+
+| 구분            | 기술                      |
+| ------------- | --------------------------- |
+| Language      | Java                        |
+| Framework     | Spring Boot 4.1.2           |
+| ORM           | Spring Data JPA, Hibernate  |
+| Security      | Spring Security             |
+| Database      | MySQL                       |
+| Build Tool    | Gradle                      |
+| API Testing   | Postman                     |
+| IDE           | IntelliJ IDEA               |
+| Collaboration | GitHub, Notion, Slack       |
