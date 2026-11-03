@@ -13,7 +13,7 @@
 
 ## 📑 목차
 
-1. **프로젝트 소개** [intro] (https://github.com/GreenAbocado/sparta-mz/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+1. **프로젝트 소개** [intro](https://github.com/GreenAbocado/sparta-mz/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 
 2. **주요 기능** [features](https://github.com/GreenAbocado/sparta-mz/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 
