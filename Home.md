@@ -32,7 +32,7 @@
 
 | 구분            | 기술                      |
 | ------------- | --------------------------- |
-| Language      | Java                        |
+| Language      | Java 17                     |
 | Framework     | Spring Boot 4.1.2           |
 | ORM           | Spring Data JPA, Hibernate  |
 | Security      | Spring Security             |
